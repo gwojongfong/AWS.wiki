@@ -16,7 +16,8 @@ connect to instance
 
     Open a command-line and connect using the rdesktop command:
 
-$ rdesktop ec2-54-152-45-128.compute-1.amazonaws.com
+$ rdesktop xxx.xxx.xxx.xxx -u Administrator -p password -r clipboard:PRIMARYCLIPBOARD
+$ rdesktop ec2-54-111-22-333.compute-1.amazonaws.com
 Autoselected keyboard map fr
 Connection established using SSL.
 WARNING: Remote desktop does not support colour depth 24; falling back to 16
