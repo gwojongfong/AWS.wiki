@@ -5,3 +5,20 @@ https://aws.amazon.com/getting-started/tutorials/launch-a-virtual-machine/
 
 WorkSpaces
 https://console.aws.amazon.com/workspaces/home?region=us-east-1#listworkspaces:
+
+========================================================================================================
+Connect to it
+    In the UI, right-click on the instance, then click Connect.
+
+connect to instance
+
+    Copy the Public DNS field value
+
+    Open a command-line and connect using the rdesktop command:
+
+$ rdesktop ec2-54-152-45-128.compute-1.amazonaws.com
+Autoselected keyboard map fr
+Connection established using SSL.
+WARNING: Remote desktop does not support colour depth 24; falling back to 16
+========================================================================================================
+
