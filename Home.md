@@ -23,3 +23,5 @@ Connection established using SSL.
 WARNING: Remote desktop does not support colour depth 24; falling back to 16
 ========================================================================================================
 
+AWS Cloud9 Web application example
+https://docs.aws.amazon.com/cloud9/latest/user-guide/app-preview.html
