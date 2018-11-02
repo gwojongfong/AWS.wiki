@@ -31,3 +31,6 @@ AWS Cloud9 Web application example
 https://docs.aws.amazon.com/cloud9/latest/user-guide/app-preview.html
 
 https://medium.com/the-n00b-code-chronicles/how-to-deploy-a-node-js-web-app-using-express-in-cloud9-91e73910293f
+
+Share a Running Application over the Internet
+https://docs.aws.amazon.com/cloud9/latest/user-guide/app-preview.html#app-preview-share
